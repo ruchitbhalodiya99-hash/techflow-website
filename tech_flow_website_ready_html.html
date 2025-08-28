@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TechFlow — Smarter Project Management for Remote Teams</title>
+  <meta name="description" content="AI-powered project management built for remote teams. Faster onboarding, advanced analytics, 150+ integrations." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#2563eb;--muted:#94a3b8;--glass:rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}body{font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial,sans-serif;margin:0;background:linear-gradient(180deg,#081022 0%, #071222 100%);color:#e6eef8;-webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo .mark{width:44px;height:44px;background:linear-gradient(135deg,#60a5fa,#7c3aed);border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav a{color:var(--muted);margin-left:18px;text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:28px}
+    .hero .intro h1{font-size:34px;margin:0 0 12px;line-height:1.05}
+    .badge{display:inline-block;background:var(--glass);padding:8px 12px;border-radius:999px;color:#cfe4ff;font-weight:600;margin-bottom:12px}
+    .cta-row{margin-top:18px}
+    .btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:700;border:0;cursor:pointer;text-decoration:none}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#7c3aed);color:#fff;box-shadow:0 6px 18px rgba(37,99,235,0.18)}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .stats{display:flex;gap:12px;margin-top:18px}
+    .stat{background:rgba(255,255,255,0.02);padding:14px;border-radius:10px;text-align:center;min-width:110px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:18px;border-radius:12px}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+    .feature{padding:16px;border-radius:10px;background:var(--card);border:1px solid rgba(255,255,255,0.02)}
+    .feature h4{margin:6px 0 8px}
+    .demo{background:#071325;border-radius:12px;padding:12px}
+    .comparison{display:flex;gap:12px;margin-top:28px}
+    .compare-card{flex:1;padding:16px;border-radius:10px;background:linear-gradient(180deg,#071227,#061021);border:1px solid rgba(255,255,255,0.03)}
+    .pricing{display:flex;gap:18px;margin-top:28px}
+    .price{padding:18px;border-radius:12px;background:linear-gradient(180deg,#071227,#04101a);flex:1}
+    footer{margin-top:48px;padding:28px 0;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+    .cta-demo{display:flex;gap:12px;align-items:center}
+    /* Responsive */
+    @media (max-width:960px){.hero{grid-template-columns:1fr}.features{grid-template-columns:1fr}.comparison{flex-direction:column}.pricing{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="mark">TF</div>
+        <div>
+          <div style="font-weight:700">TechFlow</div>
+          <div style="font-size:12px;color:var(--muted)">Project management for remote teams</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#features">Product</a>
+        <a href="#enterprise">Enterprise</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#resources">Resources</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="intro">
+          <div class="badge">Trusted by remote-first teams • 150+ integrations</div>
+          <h1>Smarter project management<br><span style="color:var(--accent)">AI-powered</span> for remote teams</h1>
+          <p style="color:var(--muted);margin-top:8px">Prioritize the right work, onboard faster, and measure impact with analytics built for distributed collaboration.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#contact">Request a Demo</a>
+            <a class="btn btn-ghost" href="#pricing" style="margin-left:12px">Start Free Trial</a>
+          </div>
+          <div class="stats" aria-hidden>
+            <div class="stat card"><strong>4.6/5</strong><div style="font-size:12px;color:var(--muted)">User Rating</div></div>
+            <div class="stat card"><strong>89%</strong><div style="font-size:12px;color:var(--muted)">Retention</div></div>
+            <div class="stat card"><strong>3.2 days</strong><div style="font-size:12px;color:var(--muted)">Avg Onboard</div></div>
+          </div>
+        </div>
+
+        <aside class="card demo">
+          <div style="display:flex;gap:12px;align-items:center;justify-content:space-between">
+            <div>
+              <div style="font-size:12px;color:var(--muted)">Live demo</div>
+              <div style="font-weight:700;margin-top:6px">AI Task Prioritization</div>
+            </div>
+            <div style="font-size:13px;color:var(--muted)">85% satisfaction</div>
+          </div>
+          <div style="height:220px;margin-top:12px;background-image:url('https://images.unsplash.com/photo-1581093588401-4b4fd5c6d85b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=');background-size:cover;border-radius:8px;filter:brightness(0.6)"></div>
+        </aside>
+      </section>
+
+      <section id="features" class="features">
+        <div class="feature card">
+          <h4>AI Task Prioritization</h4>
+          <p style="color:var(--muted);font-size:14px">Automatically surface the top tasks that move projects forward using our ML ranking engine.</p>
+        </div>
+        <div class="feature card">
+          <h4>Advanced Analytics</h4>
+          <p style="color:var(--muted);font-size:14px">Custom dashboards that show delivery risk, team load, and outcome-based metrics.</p>
+        </div>
+        <div class="feature card">
+          <h4>Workflow Automation</h4>
+          <p style="color:var(--muted);font-size:14px">Create and share automations that reduce manual handoffs and speed delivery.</p>
+        </div>
+      </section>
+
+      <section class="comparison">
+        <div class="compare-card">
+          <h3>Why choose TechFlow</h3>
+          <ul style="color:var(--muted);font-size:14px">
+            <li>Better onboarding: 3.2 days average</li>
+            <li>High retention & NPS 72</li>
+            <li>Competitive pricing & richer analytics</li>
+          </ul>
+        </div>
+        <div class="compare-card">
+          <h3>Quick competitor snapshot</h3>
+          <table style="width:100%;color:var(--muted);font-size:13px;border-collapse:collapse">
+            <tr><td>Asana</td><td style="text-align:right">$13.49</td></tr>
+            <tr><td>Trello</td><td style="text-align:right">$10.00</td></tr>
+            <tr><td>TechFlow</td><td style="text-align:right">$11.99</td></tr>
+          </table>
+        </div>
+      </section>
+
+      <section id="enterprise" style="margin-top:28px">
+        <div class="card">
+          <h3>Enterprise-ready for teams of 50–500</h3>
+          <p style="color:var(--muted)">Dedicated onboarding, SSO, priority SLAs, and custom integrations. See ROI within 6 months for typical customers.</p>
+          <div style="display:flex;gap:12px;margin-top:12px">
+            <div style="flex:1">
+              <strong>Case study — SaaS Startup</strong>
+              <p style="color:var(--muted);font-size:14px;margin:6px 0">Delivered 30% faster product releases in 3 months.</p>
+            </div>
+            <div style="flex:1">
+              <strong>Case study — Remote Agency</strong>
+              <p style="color:var(--muted);font-size:14px;margin:6px 0">Client satisfaction up 25% due to smoother deliveries.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="pricing">
+        <div class="price card">
+          <h3>Standard</h3>
+          <div style="font-size:28px;font-weight:800;margin:8px 0">$11.99 <span style="font-size:14px;font-weight:600;color:var(--muted)">/user/mo</span></div>
+          <ul style="color:var(--muted)">
+            <li>AI prioritization</li>
+            <li>Analytics dashboard</li>
+            <li>150+ integrations</li>
+          </ul>
+          <div style="margin-top:10px"><a class="btn btn-primary" href="#contact">Start Trial</a></div>
+        </div>
+        <div class="price card">
+          <h3>Enterprise</h3>
+          <div style="font-size:18px;color:var(--muted);margin:8px 0">Custom pricing • Dedicated support</div>
+          <ul style="color:var(--muted)">
+            <li>SSO & advanced security</li>
+            <li>Custom onboarding</li>
+            <li>Priority SLA</li>
+          </ul>
+          <div style="margin-top:10px"><a class="btn btn-ghost" href="#contact">Get Quote</a></div>
+        </div>
+      </section>
+
+      <section id="resources" style="margin-top:28px">
+        <div class="card">
+          <h3>Resources</h3>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+            <div style="min-width:220px;padding:12px;background:rgba(255,255,255,0.02);border-radius:8px">Whitepaper: AI in PM</div>
+            <div style="min-width:220px;padding:12px;background:rgba(255,255,255,0.02);border-radius:8px">Case studies</div>
+            <div style="min-width:220px;padding:12px;background:rgba(255,255,255,0.02);border-radius:8px">ROI calculator</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:28px">
+        <div class="card" style="display:flex;gap:18px;flex-wrap:wrap">
+          <div style="flex:1;min-width:280px">
+            <h3>Request a demo</h3>
+            <p style="color:var(--muted)">Tell us about your team and we’ll show a tailored walkthrough.</p>
+            <form onsubmit="event.preventDefault();alert('Demo request submitted — this is a static prototype.');" style="display:grid;gap:8px">
+              <input placeholder="Full name" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+              <input placeholder="Work email" type="email" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+              <input placeholder="Company size (e.g. 50)" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+              <textarea placeholder="Message" rows="4" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"></textarea>
+              <div style="display:flex;gap:8px"><button class="btn btn-primary" type="submit">Book Demo</button><button class="btn btn-ghost" type="reset">Reset</button></div>
+            </form>
+          </div>
+          <div style="flex:1;min-width:240px">
+            <h4 style="margin-top:0">Contact</h4>
+            <p style="color:var(--muted);font-size:14px">Email: sales@techflow.example</p>
+            <p style="color:var(--muted);font-size:14px">LinkedIn: /company/techflow</p>
+            <div style="margin-top:10px"><strong>Office</strong><p style="color:var(--muted);font-size:13px;margin:6px 0">Remote-first · Worldwide</p></div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© TechFlow Solutions • Built for remote teams</div>
+      <div style="display:flex;gap:12px"><a style="color:var(--muted);text-decoration:none">Privacy</a><a style="color:var(--muted);text-decoration:none">Terms</a></div>
+    </footer>
+  </div>
+
+  <script>
+    // tiny interactive touches for prototype
+    document.querySelectorAll('.btn-primary').forEach(b=>b.addEventListener('click',e=>{const href=b.getAttribute('href');if(href&&href.startsWith('#')){e.preventDefault();document.querySelector(href).scrollIntoView({behavior:'smooth'})}}));
+  </script>
+</body>
+</html>
